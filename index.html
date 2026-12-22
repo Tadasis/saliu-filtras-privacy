@@ -2,16 +2,35 @@
 <html lang="lt">
 <head>
   <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Privatumo politika — Šalių ir miestų filtras</title>
+  <style>
+    body {
+      max-width: 720px;
+      margin: 40px auto;
+      padding: 0 20px;
+      font-family: system-ui, -apple-system, sans-serif;
+      line-height: 1.6;
+      color: #1f2937;
+    }
+    h1, h2 { color: #111827; }
+    code {
+      background: #f3f4f6;
+      padding: 2px 5px;
+      border-radius: 4px;
+      font-size: 0.92em;
+    }
+  </style>
 </head>
 <body>
   <h1>Privatumo politika</h1>
-  <p>Atnaujinta: 2026-12-22. Plėtinys: „Šalių ir miestų filtras“ (v12.0).</p>
+  <p>Atnaujinta: 2026-12-22. Plėtinys: „Šalių ir miestų filtras“ (v12.0). Tai neoficialus, nepriklausomas įrankis, nesusijęs su UAB „Vinted“.</p>
 
   <h2>Kokie duomenys tvarkomi</h2>
   <ul>
     <li><strong>Pardavėjų talpykla (Cloudflare D1):</strong> siunčiamas tik vienpusis SHA-256 pseudonimas (<code>seller_hash</code>), šalis (<code>LT</code> / <code>FOREIGN</code>) ir suapvalinta vietovė (didmiestis, rajonas/savivaldybė arba šalis). Pardavėjų vardai, profilių URL, el. paštai ar skelbimų tekstai nerenkami.</li>
     <li><strong>PRO licencijos tikrinimas:</strong> aktyvuojant ar atjungiant licenciją tikrinamas raktas (<code>licenseKey</code>) ir atsitiktinis įrenginio identifikatorius (<code>deviceId</code>).</li>
+    <li><strong>Apsauga nuo perkrovos (rate limit):</strong> IP adresas laikinai (iki 60 s) naudojamas tik serverio operatyviojoje atmintyje užklausų srautui riboti ir nėra saugomas duomenų bazėje.</li>
     <li><strong>Vietinė atmintis:</strong> filtrų nustatymai ir šablonai saugomi tik jūsų naršyklės <code>chrome.storage</code>.</li>
   </ul>
 
